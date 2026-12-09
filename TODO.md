@@ -84,6 +84,8 @@ Legendary Delicacies 조사 기준은 공식 저장소 커밋 `33a902c4618e1c6b4
 
 ## 5. 전투·성장·사망·이동
 
+- [ ] **[기술 검증·설정 결정] PlayerRevive**: 채택 확정. Forge 1.20.1 배포 버전·필수 의존성과 동시 실행을 확인한다. 구조 대기 시간·구조 소요 시간·부활 후 상태를 정하고, Spiral Abyss의 사망·전멸·웨이브 전환·재도전 처리, Epic RPG: In Combat의 행동 제한, Party HUD 표시와의 호환성을 검증한다. 실제 사망 시 기존 아이템·경험치 유지 정책이 정상 적용되는지도 확인한다.
+
 - [ ] **[기술 검증·세부 기획] Illage and Spillage**: 일반 월드·Spiral Abyss 양쪽 활용을 위한 채택은 확정이다. Forge 1.20.1 배포 버전·필수 의존성, 일반 월드 출현 방식과 빈도, 비경 외부 몹 등록·소환 및 레이드 밖 AI 동작을 확인한다. 소환몹·지형 파괴·보상·난이도와 비경 클리어 판정도 검증한다.
 
 - [ ] **[기술 검증·세부 기획] Born in Chaos → Spiral Abyss**: 모드 채택과 나선비경 몹 공급 용도는 확정이다. Forge 1.20.1 배포 버전·필수 의존성, 나선비경의 외부 모드 몹 등록·소환 가능 여부, 사용할 몹·난이도·드롭을 확인한다. 사용자 보고상 갑툭튀하는 몹이 있으므로 일반 월드 자연 스폰율은 대폭 조정한다. 대상 몹별 스폰 빈도·조건과 조정 가능한 설정을 확인하고 수치를 결정한다. 사용자가 말한 “은신했다가 튀어나오는 몹”은 Nightmare Stalker로 추정하며, 우선 스폰 조정 후보로 검토한다. 동일 몹 여부와 은신·기습 행동은 인게임에서 확인하기 전까지 미확정으로 둔다. 일반 월드 자연 스폰 허용 범위는 별도로 결정하며, 나선비경 전용 스폰이나 특정 몹 완전 제외로 임의 확정하지 않는다.
@@ -225,7 +227,9 @@ Legendary Delicacies 조사 기준은 공식 저장소 커밋 `33a902c4618e1c6b4
 - [ ] Jade 몬스터 전투 정보 비활성화 설정 확인.
 - [ ] Jade의 서버 측 정보 표시 제한 가능 여부 확인.
 - [ ] BetterHP 숫자형 체력과 바닐라 하트 동시 표시 가능 여부 확인.
-- [ ] BetterHP, AppleSkin, SeasonHud, Starcatcher HUD 간 충돌 확인.
+- [ ] BetterHP, AppleSkin, SeasonHud, Starcatcher HUD, Epic RPG: Party HUD 간 충돌 확인.
+- [ ] **[정보 확인·기술 검증] Epic RPG: Party HUD**: 사용자 추가 보고로 채택은 확정. 현재 명칭은 사용자 표기이며 정확한 배포 페이지·공식 명칭·설치 버전·의존성을 확인한다. Spiral Abyss 파티 시스템과의 자동 연동은 확인 전까지 가정하지 않는다.
+- [ ] **[기술 검증·설정 결정] Epic RPG: In Combat**: 채택 확정. 사용자 제공 설명으로 공격·피격 시 전투 상태 활성화 및 블록 설치 등 행동 제한, 설정 지원을 확인했다. Forge 1.20.1 배포 버전·의존성·동시 실행, 전투 해제 시간, 전체 제한 행동과 예외 설정을 확인한다. 차원·몹별 적용 범위 설정 지원 여부와 생활·건축 및 나선비경에 미치는 영향을 검토한 후 운영 설정을 정한다. 비경·보스전 한정 적용은 확정하지 않는다. 출처: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/epic-rpg-incombat), [Modrinth](https://modrinth.com/mod/epic-rpg-incombat). 배포 페이지 직접 열람과 실행 검증은 미완료다.
 - [ ] Inventory Profiles Next 자동 도구 교체 기본 비활성화.
 - [ ] Simple Voice Chat UDP 포트 설정.
 - [ ] Personality와 전투 애니메이션 호환성 확인.

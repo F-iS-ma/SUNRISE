@@ -1,6 +1,6 @@
 # 기획 보류·미정 및 검토 목록
 
-최종 수정일: 2026년 12월 8일
+최종 수정일: 2026년 12월 9일
 
 공식 기획서: [마인크래프트 모드 서버 통합 기획서.md](마인크래프트%20모드%20서버%20통합%20기획서.md)
 
@@ -51,7 +51,7 @@
 
 ### 2026-12-08 남은 음식·호환 애드온 소스 확인
 
-자료 확인 결과이며 실제 모드팩 설치·실행·전체 레시피 검증 완료를 뜻하지 않는다. Alex's Caves와 음식 애드온 2종은 제외했다. 아래 6개는 이번 조사로 임의 제외하지 않는다.
+자료 확인 결과이며 실제 모드팩 설치·실행·전체 레시피 검증 완료를 뜻하지 않는다. 아래 6개는 이번 조사로 임의 제외하지 않는다. Alex's Caves와 Cave Delight는 12월 9일 재채택했으며 검증 항목은 아래 별도로 기록한다.
 
 | 애드온 | 확인 결과 | 남은 확인 |
 |---|---|---|
@@ -73,6 +73,14 @@ Legendary Delicacies 조사 기준은 공식 저장소 커밋 `33a902c4618e1c6b4
 - [Let's Do Addon: Compat](https://github.com/Ninjdai1/letsdo-addon-compat)
 - [Seasonal Let's Do](https://github.com/xhyrom/seasonal-letsdo/tree/ver/1.20.1)
 
+
+### 2026-12-09 탐험 모드 및 요리 애드온 추가 검증
+
+- [ ] **[기술 검증] Alex's Caves + Cave Delight / L_Ender's Cataclysm + L_Ender's Cataclysm Delight**: 네 모드의 채택은 확정이다. Minecraft 1.20.1 Forge 배포 버전·필수 의존성과 동시 실행을 확인한다.
+- [ ] **[기술 검증] Hands-On 조리·숙련도**: 두 요리 애드온의 전체 레시피·조리 설비·숙련도 연동을 실제 확인한다. 소스에서 FD 냄비 레시피를 확인했으나 완전 호환이나 실행 검증 완료를 뜻하지 않는다.
+- [ ] **[밸런스 검토] L_Ender's Cataclysm Delight 음식 성장**: 공식 README의 음식 섭취 기반 능력치 성장 시스템에 대해 설정 가능 범위와 기존 서버 성장 설계와의 중복을 확인하고 적용 방식을 결정한다.
+
+출처: [Cave Delight 소스](https://github.com/TheValiantSquidward/CaveDelight/tree/9895439522eb372abb41ad10359de9a7708fe7fa), [L_Ender's Cataclysm Delight 소스 및 설명](https://github.com/Chaolux1/LendersDelight/tree/b7ea6689cbadc2721bb1e27c2e3f951b70b1b43c).
 
 ## 5. 전투·성장·사망·이동
 

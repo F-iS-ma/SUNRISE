@@ -1,5 +1,14 @@
 # 기획 변경 이력
 
+## 2026년 12월 9일
+
+### 동굴·보스 탐험 및 요리 애드온 채택
+
+- 사용자 결정에 따라 Alex's Caves와 Cave Delight를 재채택하고, L_Ender's Cataclysm과 L_Ender's Cataclysm Delight를 채택했다. 각 기반 모드의 요리 애드온은 위 하나씩만 사용한다.
+- Alex's Caves Delight는 제외를 유지하고 사유를 수정했다. Cataclysm Delicacies도 채택하지 않는다. Born in Chaos는 이번 추가에 포함하지 않았다.
+- 이름이 확인된 확정 모드는 66개에서 70개로 늘었다. 필수 라이브러리는 집계에서 제외한다.
+- 실제 배포 버전·의존성·Hands-On 조리 및 숙련도 연동, Cataclysm Delight의 음식 성장 밸런스 검토는 TODO에 기록했다. 모드 설치나 실행 검증은 하지 않았다.
+
 ## 2026년 12월 8일
 
 ### Spiral Abyss 모드명 확정
